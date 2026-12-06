@@ -46,7 +46,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 DF_PATH = os.path.join(BASE_DIR, "df.pkl")
 INDICES_PATH = os.path.join(BASE_DIR, "indices.pkl")
-TFIDF_MATRIX_PATH = os.path.join(BASE_DIR, "tfidf_matrix.pkl")
+TFIDF_MATRIX_PATH = os.path.join(BASE_DIR, "tfidf_metrics.pkl")
 TFIDF_PATH = os.path.join(BASE_DIR, "tfidf.pkl")
 
 df: Optional[pd.DataFrame] = None
