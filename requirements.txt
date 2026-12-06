@@ -1,0 +1,23 @@
+# Movie Recommendation System
+# Install with: python -m pip install -r requirements.txt
+
+# Streamlit frontend
+streamlit>=1.32,<2
+requests>=2.31
+
+# FastAPI backend
+fastapi>=0.110
+uvicorn[standard]>=0.27
+httpx>=0.27
+python-dotenv>=1.0
+pydantic>=2.6
+
+# Data processing and recommendation model
+numpy>=1.24,<3
+pandas>=2.0
+scikit-learn>=1.3
+
+# Notebook / NLP preprocessing and visualization
+nltk>=3.8
+matplotlib>=3.7
+seaborn>=0.13
